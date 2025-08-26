@@ -1,0 +1,14 @@
+/* Main CSS File - Portfolio Website */
+
+/* Import all component stylesheets */
+@import url('./utilities/variables.css');
+@import url('./utilities/reset.css');
+@import url('./utilities/animations.css');
+@import url('./components/navigation.css');
+@import url('./components/hero.css');
+@import url('./components/about.css');
+@import url('./components/skills.css');
+@import url('./components/projects.css');
+@import url('./components/contact.css');
+@import url('./components/footer.css');
+@import url('./utilities/responsive.css'); 
